@@ -1,15 +1,15 @@
 from random import randint
 
 number = randint(1, 100)
-print('Guess a number from 1 to 100')
+print('Угадай число от 1 до 100')
 
 while True:
     x = int(input())
 
     if x < number:
-        print("Lozer, number biger")
+        print("больше")
     elif x > number:
-        print("Omg, number smaller") 
+        print("Меньше") 
     else:
         break
-print("Sigma, correct answer is", number)
+print("Хорош, правильный ответ", number)
